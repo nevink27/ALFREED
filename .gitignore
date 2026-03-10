@@ -1,0 +1,13 @@
+*.ark
+*.scp
+*.gz
+*.zip
+data/train_ssl/
+data/test_ssl/
+data/train_ssl_feats/
+exp/
+ivectors_*_npy/
+GMM-UBM/
+__pycache__/
+*.pyc
+.DS_Store
